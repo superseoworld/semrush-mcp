@@ -25,12 +25,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thomaswawra/semrush-mcp.git"
+    "url": "git+https://github.com/superseoworld/semrush-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/thomaswawra/semrush-mcp/issues"
+    "url": "https://github.com/superseoworld/semrush-mcp/issues"
   },
-  "homepage": "https://github.com/thomaswawra/semrush-mcp#readme",
+  "homepage": "https://github.com/superseoworld/semrush-mcp#readme",
   "author": "Thomas Wawra",
   "license": "MIT",
   "engines": {
