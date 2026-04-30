@@ -1,6 +1,6 @@
 {
   "name": "semrush-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "An MCP server for Semrush API integration",
   "main": "dist/index.js",
   "type": "module",
